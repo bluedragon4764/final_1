@@ -49,7 +49,7 @@ class GradeLogic(QMainWindow, Ui_MainWindow):
             mid = sum(grades[1:-1]) / (n - 2)
         elif n == 2:
             mid = sum(grades) / 2
-        else:
+        else:  # n == 1
             mid = grades[0]
 
 
@@ -74,14 +74,10 @@ class GradeLogic(QMainWindow, Ui_MainWindow):
 
 
     def submit1(self):
-     try:
+
         attemps = int(self.attemps.text().strip())
-        if self.name and self.name.isalpha():
+        if self.name.text() and self.name.text().isalpha():
             name = self.name.text().strip()
-        else:
-            raise ValueError
-
-
 
         if attemps == 1:
             self.grade1.setEnabled(True)
@@ -97,12 +93,6 @@ class GradeLogic(QMainWindow, Ui_MainWindow):
             self.grade2.setEnabled(True)
             self.grade3.setEnabled(True)
             self.grade4.setEnabled(True)
-
-     except ValueError:
-         self.text_and_error.setPlainText("Please the proper letter or number")
-         return
-
-
 
 
     def __str__(self):
