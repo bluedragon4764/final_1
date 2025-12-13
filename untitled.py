@@ -75,7 +75,7 @@ class Ui_vote_menu(object):
         _translate = QtCore.QCoreApplication.translate
         vote_menu.setWindowTitle(_translate("vote_menu", "vote_menu"))
         self.submit_vote.setText(_translate("vote_menu", "vote"))
-        self.pushButton_2.setText(_translate("vote_menu", "Exit"))
+        self.pushButton_2.setText(_translate("vote_menu", "save and exit"))
         self.plainTextEdit.setPlainText(_translate("vote_menu", "john"))
         self.textEdit.setHtml(_translate("vote_menu", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
